@@ -1,41 +1,44 @@
-# To-Do List Application
+# To-Do List
 
-Welcome to the To-Do List Application! This project is a simple yet effective way to manage your tasks and keep track of what needs to be done. Built using [technology stack, Node.js, Express, MongoDB], this application allows users to create, read, update, and delete tasks efficiently.
+A full stack task manager. Create, view, update and delete tasks, with each task stored in MongoDB.
 
-## Features
+## Stack
 
-- **User-Friendly Interface:** A clean and intuitive design for easy navigation.
-- **Task Management:** Add, edit, and delete tasks to keep your to-do list organized.
-- **Persistent Data Storage:** Store your tasks securely in a database.
-- **Responsive Design:** Access your to-do list on various devices, including desktops and mobiles.
-- **Filter and Sort Tasks:** Easily manage your tasks by filtering or sorting them based on different criteria.
+- **Frontend:** React 18, Vite, Tailwind CSS, Axios
+- **Backend:** Node.js, Express, Mongoose
+- **Database:** MongoDB
 
-## To access the application
-Open your web browser and navigate to: https://github.com/yusuf-muibi/todo_list.git
+## API
 
+| Method | Route | Purpose |
+| :--- | :--- | :--- |
+| GET | /tasks | List all tasks |
+| POST | /tasks | List all tasks (used by the frontend on load) |
+| POST | /newTask | Create a task (title, description, status) |
+| PUT | /tasks/:id | Update a task |
+| DELETE | /tasks/:id | Delete a task |
 
-## Usage
+## Run locally
 
-Once the application is running, you can:
+Backend:
 
-- **Add Tasks:** Enter a task in the input field and click "Add" to include it in your to-do list.
-- **Edit Tasks:** Click on a task to edit its details.
-- **Delete Tasks:** Remove a task by clicking the delete button next to it.
-- **Filter and Sort:** Use the filter options to display specific tasks or sort them by priority or due date.
+```bash
+cd backend
+npm install
+cp .env.example .env    # set MONGO_URL to your MongoDB connection string
+npm run dev
+```
 
-## Technologies Used
+Frontend:
 
-- **Frontend:** HTML, CSS, JavaScript 
-- **Backend:** Node.js, Express
-- **Database:** MongoDB 
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
+The frontend currently calls the hosted backend URL in `frontend/src/App.jsx`. Change it to `http://localhost:5000` to use your local backend.
 
 ## Contact
 
-For any questions or suggestions, feel free to reach out to us:
-
-- **GitHub:** [yusuf-muibi](https://github.com/yusuf-muibi/todo_list)
-- **Email:** [muibiyusuf@hotmail.com]
-- **Email:** [owolabioluwasemilogo04@gmail.com]
-
-Thank you for checking out the To-Do List Application!
+Yusuf Muibi: muibiyusuf01@gmail.com, muibiyusuf@hotmail.com
